@@ -1,6 +1,6 @@
 # Publishing to Maven Central via Sonatype
 
-First, [follow the instructions for installing gpg and creating a key file](http://central.sonatype.org/pages/working-with-pgp-signatures.html).
+First, [follow the instructions for installing GPG and creating a key file](http://central.sonatype.org/pages/working-with-pgp-signatures.html).
 
 Once you've done that, you should create a `gradle.properties` file your `~/.gradle` directory with the following properties to avoid specifying the same information every time you want to publish:
 
