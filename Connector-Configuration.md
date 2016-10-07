@@ -71,7 +71,7 @@ Whether or not to automatically update BigQuery schemas
 The maximum number of records to buffer per table before temporarily halting the flow of new records, or -1 for unlimited buffering
 
 * **Type**: long
-* **Default**: 100,000
+* **Default**: 100000
 
 ### bigQueryRetry
 The number of retry attempts that will be made per BigQuery request that fails with a backend error
@@ -84,3 +84,9 @@ The amount of time, in milliseconds to wait between BigQuery backend error retri
 
 * **Type**: long
 * **Default**: 1,000
+
+### topicsToTables
+A list of mappings from topic regexes to table names. Note the regex must include capture groups that are referenced in the format string using placeholders (i.e. $1) (form of <topic regex>=<format string>).
+
+* **Type**: List of comma-delimited strings
+* **Default** null
