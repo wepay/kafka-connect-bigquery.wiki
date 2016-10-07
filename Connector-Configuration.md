@@ -31,12 +31,6 @@ The base URL of a schema registry
 * **Default**: ""
 * **Required** if and only if *autoCreateTables* or *autoUpdateSchemas* is enabled
 
-### maxWriteSize
-The maximum number of records to write at once to BigQuery, or -1 for no limit (cannot be zero)
-
-* **Type**: int
-* **Default**: 100,000
-
 ### sanitizeTopics
 Whether to automatically sanitize topic names before using them as table names; if not enabled topics names will be used directly as table names
 
