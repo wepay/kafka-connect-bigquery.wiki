@@ -84,3 +84,14 @@ A list of mappings from topic regexes to table names. Note the regex must includ
 
 * **Type**: List of comma-delimited strings
 * **Default** null
+
+### batchWriter
+The batch writer class to be used. At the moment there are only two options: 
+
+* com.wepay.kafka.connect.bigquery.write.batch.DynamicBatchWriter
+* com.wepay.kafka.connect.bigquery.write.batch.SingleBatchWriter
+
+See these classes for documentation.
+
+* **Type**: String
+* **Default** com.wepay.kafka.connect.bigquery.write.batch.DynamicBatchWriter
