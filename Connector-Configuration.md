@@ -24,8 +24,8 @@ The file containing a JSON key with BigQuery service account credentials
 * **Type**: String
 * **Default**: ""
 
-### registry
-The base URL of a schema registry
+### schemaRegistryLocation
+The base URL of the Schema Registry instance to use
 
 * **Type**: String
 * **Default**: ""
