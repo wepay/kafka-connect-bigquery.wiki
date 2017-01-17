@@ -94,4 +94,16 @@ The batch writer class to be used. At the moment there are only two options:
 See these classes for documentation.
 
 * **Type**: String
-* **Default** com.wepay.kafka.connect.bigquery.write.batch.DynamicBatchWriter
+* **Default**: com.wepay.kafka.connect.bigquery.write.batch.DynamicBatchWriter
+
+## threadPoolSize
+The size of the BigQuery write thread pool. This establishes the maximum number of concurrent writes to BigQuery.
+
+* **Type**: Integer
+* **Default**: 10
+
+## queueSize
+The maximum size (or -1 for no maximum size) of the worker queue for bigQuery write requests before all topics are paused. This is a soft limit; the size of the queue can go over this before topics are paused. All topics will be resumed once a flush is requested or the size of the queue drops under half of the maximum size.
+
+* **Type**: Integer
+* **Default**: -1
