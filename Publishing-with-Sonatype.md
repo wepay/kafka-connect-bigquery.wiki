@@ -2,7 +2,7 @@
 
 First, [follow the instructions for installing GPG and creating a key file](http://central.sonatype.org/pages/working-with-pgp-signatures.html).  You will need a version of GPG < 2.1.
 
-If this is your first time releasing KCBQ, you will need to [create your JIRA account](https://issues.sonatype.org/secure/Signup!default.jspa), and then [create a JIRA ticket](https://issues.sonatype.org/secure/CreateIssue.jspa?issuetype=21&pid=10134) to request permission(for your account) to deploy artifacts to `com.wepay.kcbq`(our groupId). For more information visit [OSSRH Guide](http://central.sonatype.org/pages/ossrh-guide.html).
+If this is your first time releasing KCBQ, you will need to [create your JIRA account](https://issues.sonatype.org/secure/Signup!default.jspa), and then [create a JIRA ticket](https://issues.sonatype.org/secure/CreateIssue.jspa?issuetype=21&pid=10134) to request permission (for your account) to deploy artifacts to `com.wepay.kcbq` (our groupId). For more information visit [OSSRH Guide](http://central.sonatype.org/pages/ossrh-guide.html).
 
 Once you've done that, you should create a `gradle.properties` file in your `~/.gradle` directory with the following properties to avoid specifying the same information every time you want to publish:
 
