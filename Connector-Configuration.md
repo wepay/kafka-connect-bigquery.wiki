@@ -18,6 +18,13 @@ Names for the datasets Kafka topics will write to (form of `<topic regex>=<datas
 * **Type**: List of comma-delimited strings
 * **Required** (no default)
 
+### gcsFolderName
+The name of the folder under the bucket in which gcs blobs used to batch load to BigQuery should be located. 
+Only relevant if enableBatchLoad is configured.
+
+* **Type**: String
+* **Default**: ""
+
 ### keyfile
 The file containing a JSON key with BigQuery service account credentials
 
