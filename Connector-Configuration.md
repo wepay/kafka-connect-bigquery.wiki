@@ -44,11 +44,19 @@ Whether to automatically sanitize topic names before using them as table names; 
 * **Type**: boolean
 * **Default**: false
 
-### includeKafkaData
-Whether to include an extra block containing the Kafka source topic, offset, and partition information in the resulting BigQuery rows
+### kafkaDataFieldName
+The name of Kafka data (containing kafka topic, offset, and partition information) field in BigQuery. 
+If this config is set to null, Kafka data information will not be included in resulted BigQuery rows.
 
-* **Type**: boolean
-* **Default**: false
+* **Type**: String
+* **Default**: null
+
+### kafkaKeyFieldName
+The name of Kafka key (containing kafka key information) field in BigQuery. 
+If this config is set to null, Kafka key information will not be included in resulted BigQuery rows.
+
+* **Type**: String
+* **Default**: null
 
 ### avroDataCacheSize
 The size of the cache to use when converting schemas from Avro to Kafka Connect
