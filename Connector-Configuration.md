@@ -47,6 +47,7 @@ Whether to automatically sanitize topic names before using them as table names; 
 ### kafkaDataFieldName
 The name of Kafka data (containing kafka topic, offset, and partition information) field in BigQuery. 
 If this config is set to null, Kafka data information will not be included in resulted BigQuery rows.
+Example: kafkaData
 
 * **Type**: String
 * **Default**: null
@@ -54,6 +55,7 @@ If this config is set to null, Kafka data information will not be included in re
 ### kafkaKeyFieldName
 The name of Kafka key (containing kafka key information) field in BigQuery. 
 If this config is set to null, Kafka key information will not be included in resulted BigQuery rows.
+Example: kafkaKey
 
 * **Type**: String
 * **Default**: null
